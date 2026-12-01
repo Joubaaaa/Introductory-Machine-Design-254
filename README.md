@@ -8,3 +8,5 @@ This project involved various details:
 - Specifying seals, circlips, fasteners and a bill of materials
 - Applying limits and fits, geometric tolerances (perpendicularity and concentricity of the shaft) and surface finishes
 - ISO drawing standards: section views, title blocks, tolerance tables and annotations
+
+Only my own drawings are included. The full report, assignment brief and my teammate's drawings have been left out to respect the university's academic integrity rules.
